@@ -1,0 +1,9 @@
+streamlit>=1.20.0
+google-generativeai>=0.1.0
+faiss-cpu==1.7.4
+numpy<2.0,>=1.24
+tqdm
+python-dotenv
+pypdf2
+sentencepiece==0.1.99
+nltk>=3.8
